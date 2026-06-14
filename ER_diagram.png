@@ -1,0 +1,66 @@
+Users
+---------
+user_id (PK)
+name
+email
+mobile
+password
+role
+
+        |
+        |
+        |
+Complaints
+------------
+complaint_id (PK)
+user_id (FK)
+title
+description
+status
+location
+
+        |
+        |
+Officer
+------------
+officer_id (PK)
+name
+department
+
+        |
+        |
+Projects
+------------
+project_id (PK)
+officer_id (FK)
+project_name
+budget
+status
+
+        |
+        |
+Funds
+------------
+fund_id (PK)
+project_id (FK)
+allocated
+utilized
+
+        |
+        |
+Feedback
+------------
+feedback_id (PK)
+user_id (FK)
+rating
+comments
+
+        |
+        |
+Notifications
+-----------------
+notification_id (PK)
+user_id (FK)
+message
+status
+date
